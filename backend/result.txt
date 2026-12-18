@@ -1,0 +1,7 @@
+Name: soma
+MATH:90
+ENGLISH:40
+SCINENCE:60
+Total: 190 / 300
+Percentage: 63
+Result: PASS
