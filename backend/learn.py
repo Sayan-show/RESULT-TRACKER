@@ -12,7 +12,7 @@ data = pd.read_csv("database.csv")
 roll_no = st.number_input("Enter your Roll Number:", min_value=0, step=0)
 
 
-if st.button("Result Dekho"):
+if st.button("enter"):
     result = data[data['roll_no'] == roll_no]
 
     if len(result) > 0:
