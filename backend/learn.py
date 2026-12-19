@@ -30,7 +30,7 @@ if st.button("enter"):
             status = "FAIL"
 
         
-        st.success("Result Mil Gaya!")
+        
         st.write(f"**Name:** {name}")
         st.write(f"**Roll No:** {roll_no}")
         st.write(f"**Maths:** {maths}")
